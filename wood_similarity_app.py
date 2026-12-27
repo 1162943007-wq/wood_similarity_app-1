@@ -15,7 +15,7 @@ st.set_page_config(
 )
 
 # 显示新 Logo
-st.image("wood_logo.png", width=550)
+st.image("wood_logo.png.png", width=550)
 
 # ====== 多语言字典 ======
 lang_dict = {
