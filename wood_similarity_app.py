@@ -9,13 +9,13 @@ import io
 
 # ====== 页面设置 ======
 st.set_page_config(
-    page_title="木材纹理相似度评估系统 / Wood Texture Similarity System",
-    page_icon="blfu_logo.jpg",  # 使用相对路径
+    page_title="木材纹理相似度智能评估系统",
+    page_icon="🪵",
     layout="centered"
 )
 
-# 显示 logo
-st.image("blfu_logo.jpg", width=100)
+# 显示新 Logo
+st.image("wood_logo.png", width=550)
 
 # ====== 多语言字典 ======
 lang_dict = {
